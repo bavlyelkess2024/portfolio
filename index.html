@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bavly Mamdouh Lamey — Cybersecurity &amp; GRC</title>
+<meta name="description" content="Portfolio of Bavly Mamdouh Lamey: cybersecurity, information security, governance, risk and compliance (GRC), and IT technical support. Software Engineering student at Assiut National University.">
+<style>
+:root{--ink:#14202b;--muted:#53616f;--paper:#f5f7f9;--card:#ffffff;--rule:#cdd5dc;--accent:#1c4f8f;--accent-ink:#ffffff;--tag:#e6edf4;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--ink:#e7edf2;--muted:#9aa8b5;--paper:#0f161d;--card:#16202a;--rule:#2b3844;--accent:#7db2ee;--accent-ink:#0f161d;--tag:#1d2b38;color-scheme:dark}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+nav{border-bottom:1px solid var(--rule);background:var(--paper);position:sticky;top:0;z-index:5}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;padding-top:12px;padding-bottom:12px;white-space:nowrap}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+header.hero{padding:56px 0 36px;border-bottom:1px solid var(--rule)}
+h1{font:700 clamp(34px,8vw,54px)/1.05 Georgia,"Times New Roman",serif;margin:0 0 14px;letter-spacing:-.01em}
+.hero-top{display:flex;align-items:center;gap:22px;margin-bottom:14px}
+.hero-top h1{margin:0}
+.photo{width:112px;height:112px;flex:none;object-fit:cover;border-radius:6px;border:1px solid var(--rule);background:var(--tag)}
+.photo.ph{display:grid;place-items:center;font:700 34px Georgia,serif;color:var(--accent)}
+@media (max-width:480px){.hero-top{flex-direction:column;align-items:flex-start}}
+.lead{font-size:19px;max-width:60ch;margin:0 0 26px}
+.scope{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0;padding:16px 18px;background:var(--card);border:1px solid var(--rule);border-left:4px solid var(--accent);border-radius:4px;font-size:15px}
+.scope dt{color:var(--muted)}
+.scope dd{margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-block;padding:10px 16px;border-radius:4px;text-decoration:none;font-weight:600;border:1px solid var(--accent)}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+section{padding:40px 0 8px}
+h2{font:700 26px/1.2 Georgia,"Times New Roman",serif;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 20px}
+.entry{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:16px 0;border-top:1px solid var(--rule)}
+.entry:first-of-type{border-top:0}
+.when{color:var(--muted);font-size:15px}
+.entry h3{font-size:17px;margin:0}
+.entry .where{color:var(--muted);margin:0 0 6px;font-size:15px}
+.entry ul{margin:6px 0 0;padding-left:18px}
+.entry li{margin:3px 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0;padding:0;list-style:none}
+.tags li{background:var(--tag);border-radius:3px;padding:2px 8px;font-size:13px;margin:0}
+.note{font-size:14px;color:var(--muted)}
+.skills{display:grid;grid-template-columns:max-content 1fr;gap:12px 22px;margin:0}
+.skills dt{font-weight:700}
+.skills dd{margin:0}
+.certs{columns:2 300px;column-gap:32px;padding-left:18px;margin:0}
+.certs li{margin:4px 0;break-inside:avoid}
+.certs small{color:var(--muted)}
+footer{margin-top:48px;padding:28px 0 48px;border-top:1px solid var(--rule);color:var(--muted);font-size:15px}
+footer p{margin:4px 0}
+@media (max-width:620px){.entry{grid-template-columns:1fr}.skills{grid-template-columns:1fr;gap:2px}.skills dd{margin-bottom:10px}.scope{grid-template-columns:1fr;gap:0}.scope dt{margin-top:8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav{display:none}}
+</style>
+</head>
+<body>
+<nav aria-label="Sections"><div class="wrap">
+<a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+<div class="hero-top">
+<img class="photo" src="data:image/jpeg;base64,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" alt="Portrait of Bavly Mamdouh Lamey" width="112" height="112" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'photo ph',textContent:'BM'}))">
+<h1>Bavly Mamdouh Lamey</h1>
+</div>
+<p class="lead">Software Engineering student building a career in cybersecurity and governance, risk and compliance (GRC). I scan for vulnerabilities, encrypt data, and write the policies that keep systems accountable.</p>
+<dl class="scope">
+<dt>Focus</dt><dd>Cybersecurity, information security, GRC, IT technical support</dd>
+<dt>Frameworks</dt><dd>OWASP Top 10, ISO 27001, NIST CSF, PCI DSS</dd>
+<dt>Built</dt><dd>CVE scanner, encrypted file transfer, SQL injection detector, bank GRC program</dd>
+<dt>Based in</dt><dd>Assiut, Egypt. Open to internships and junior roles.</dd>
+</dl>
+<div class="cta"><a class="btn main" href="#projects">See projects</a><a class="btn" href="mailto:bavlyelkess2024@gmail.com">Email me</a></div>
+</div></header>
+
+<main class="wrap">
+<section id="about">
+<h2>About</h2>
+<p>I study Computers and Artificial Intelligence (Software Engineering track) at Assiut National University, expected June 2028. I have completed five remote internships, four of them in cybersecurity, cloud or forensics, and I work in IT support at AL Lewaa Company, where I resolve 95% of requests on the first call for more than 50 users.</p>
+<p>I have solved 400+ problems on <a href="https://codeforces.com/profile/bavlyelkess2024">Codeforces</a> (rating 1140), which is where my habit of testing edge cases comes from.</p>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<p class="sub">Newest first.</p>
+<div class="entry"><div class="when">Dec 2026 – Jan 2027</div><div><h3>Cyber Security Intern, CodeAlpha</h3><p class="where">Remote</p><ul><li>Completing practical cybersecurity assignments and projects in a virtual internship program.</li></ul></div></div>
+<div class="entry"><div class="when">Oct 2025 – Present</div><div><h3>IT Support Specialist, AL Lewaa Company</h3><p class="where">Assiut, Egypt</p><ul><li>95% first-call resolution rate supporting 50+ end-users.</li><li>Built an internal knowledge base with 100+ technical articles and documented system configurations.</li><li>Trained end-users on software tools, improving digital literacy by 30%.</li></ul></div></div>
+<div class="entry"><div class="when">Oct 2026 – Nov 2026</div><div><h3>Cyber Security Intern, SYNTECXHUB</h3><p class="where">Remote</p><ul><li>Engineered a SQL Injection Detection System (Python, Flask, OWASP Top 10) with 95% detection accuracy, using parameterized queries, input validation, sanitization, and bcrypt hashing.</li><li>Project 1: CVE vulnerability scanner. Project 2: encrypted file transfer and secure storage with a threat model.</li></ul></div></div>
+<div class="entry"><div class="when">Jul 2026</div><div><h3>Cloud Computing Intern, DecodeLabs</h3><p class="where">Remote</p><ul><li>Four-week internship on AWS and Azure fundamentals: EC2 instances, S3 storage, and IAM configurations.</li></ul></div></div>
+<div class="entry"><div class="when">Jun 2026</div><div><h3>Data Science Intern, CodeNova Tech Solutions</h3><p class="where">Remote</p><ul><li>Data analysis in Python (Pandas, NumPy, Matplotlib); validated datasets of 10,000+ records.</li></ul></div></div>
+<div class="entry"><div class="when">May 2026</div><div><h3>Cybersecurity &amp; Digital Forensics Intern, TechnoHacks Solutions</h3><p class="where">Remote</p><ul><li>Analyzed digital evidence to identify security threats in simulated environments.</li><li>Worked through security scenarios with industry professionals using standard forensic tools.</li></ul></div></div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<p class="sub">Security work first. Every project links to its source.</p>
+<div class="entry"><div class="when"><a href="https://github.com/bavlyelkess2024/CVE_Scanner">Source code</a></div><div><h3>CVE Vulnerability Scanner</h3>
+<p>Probes TCP ports concurrently, grabs service banners (TCP, HTTP, HTTPS), detects product and version, and matches them against known CVEs using the NVD API 2.0 and an offline signature database. Reports are sorted by CVSS severity in Markdown or JSON and include triage and responsible-disclosure guidance.</p>
+<ul class="tags"><li>Python</li><li>NVD API 2.0</li><li>CVSS</li><li>pytest</li><li>GitHub Actions</li></ul><p class="note">Detection only. Scan systems you own or have written permission to test.</p></div></div>
+<div class="entry"><div class="when"><a href="https://github.com/bavlyelkess2024/Secure_File_Transfer">Source code</a></div><div><h3>Secure File Transfer and Encrypted Storage</h3>
+<p>Client-server file transfer with end-to-end AES-256-GCM and TLS 1.2+ using a pinned certificate. Files and file names are stored encrypted on the server. Uploads are streamed in 1 MB chunks with per-chunk HMAC-SHA256 and SHA-256 checks, can resume after interruption, and use scrypt and HKDF for key derivation. Includes a written threat model covering MITM, key management, tampering, and DoS.</p>
+<ul class="tags"><li>Python</li><li>AES-256-GCM</li><li>TLS</li><li>HMAC</li><li>Threat modeling</li></ul><p class="note">Educational project, not independently audited.</p></div></div>
+<div class="entry"><div class="when"><a href="https://github.com/bavlyelkess2024/Detecting-Data-Leaks-Using-SQL-Injection-">Source code</a></div><div><h3>SQL Injection Detection System</h3>
+<p>Flask web app that prevents SQL injection with parameterized queries, bcrypt hashing, rate limiting, session management, and input validation. Reached 95% detection accuracy and follows OWASP Top 10 secure coding practices.</p>
+<ul class="tags"><li>Python</li><li>Flask</li><li>SQLite</li><li>OWASP Top 10</li></ul></div></div>
+<div class="entry"><div class="when"><a href="https://github.com/bavlyelkess2024/nova-bank-grc">Source code</a></div><div><h3>Nova Digital Bank GRC Project</h3>
+<p>A governance, risk and compliance program for a simulated digital bank, with 15 linked deliverables: asset register, data classification, risk register and matrix, risk treatment plan, vendor risk assessment, access control, incident response and backup policies, ISO 27001 gap assessment, NIST CSF mapping, PCI DSS checklist, audit evidence checklist, remediation tracker, and an executive report in Arabic.</p>
+<ul class="tags"><li>ISO 27001</li><li>NIST CSF</li><li>PCI DSS</li><li>Risk management</li></ul><p class="note">All data is fictional and for learning only.</p></div></div>
+<div class="entry"><div class="when">Other projects</div><div><p>
+<a href="https://github.com/bavlyelkess2024/Password-Checker">Password Strength Checker and Generator</a> (Java, JavaFX),
+<a href="https://github.com/bavlyelkess2024/Data-Redundancy-Removal-System-">Data Redundancy Removal System</a> (Python, Pandas),
+<a href="https://github.com/bavlyelkess2024/Cloud---Based-Bus-Pass-System-">Cloud-Based Bus Pass System</a> (Python), and
+<a href="https://github.com/bavlyelkess2024/python-project">Calculator Application</a> (Python, Tkinter).</p></div></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<dl class="skills">
+<dt>Cybersecurity</dt><dd>Vulnerability scanning, CVE, NVD and CVSS analysis, OWASP Top 10, SQL injection prevention, digital forensics, network security, applied cryptography (AES-256-GCM, TLS, HMAC, scrypt), threat modeling, Kali Linux, Wireshark</dd>
+<dt>Governance and compliance</dt><dd>GRC, risk management, ISO 27001, NIST CSF, PCI DSS (project-based), risk register and treatment, gap assessment, security policy development, audit evidence, vendor risk assessment</dd>
+<dt>IT technical support</dt><dd>End-user support, hardware and software troubleshooting, IT equipment maintenance, knowledge base and configuration documentation, user training, computer networks, Microsoft Office</dd>
+<dt>Programming and tools</dt><dd>Python, Java, C#, C++, C, SQL, JavaScript, Flask, SQLite, REST API, Git, GitHub, VS Code, Postman</dd>
+<dt>Languages</dt><dd>Arabic (native), English (professional)</dd>
+</dl>
+</section>
+
+<section id="certifications">
+<h2>Certifications</h2>
+<p class="sub">Security and networking first.</p>
+<ul class="certs">
+<li>IT, Cybersecurity and GRC Fundamentals (Arabic) <small>Cyvitrix Learning Academy, Dec 2026</small></li>
+<li>Cybersecurity For All <small>Mahara-Tech / ITI / EG-CERT, Jul 2025</small></li>
+<li>Cybersecurity Foundation Level <small>Mahara-Tech / ITI Cybersecurity Academy, 2025</small></li>
+<li>Computer Network Fundamentals <small>Mahara-Tech / ITI Cybersecurity Academy, 2025</small></li>
+<li>Implementation of Computer Network Fundamentals <small>Mahara-Tech, 2025</small></li>
+<li>Microsoft Learn Student Ambassador Guide Workshop <small>Buildon IND / Unstop</small></li>
+<li>Google Cloud Arcade Guide Workshop <small>Buildon IND / Google Cloud / Unstop, 2026</small></li>
+<li>AI Literacy <small>MCIT / Microsoft / Fast Lane, Jun 2026</small></li>
+<li>Internship Common Aptitude Test (participation) <small>Labmentix, Nov 2026</small></li>
+<li>Build with AI: Masr Edition (attendance) <small>Google for Developers / ITI, 2026</small></li>
+<li>InnovEgypt Entrepreneurship Program <small>ITIDA / TIEC, 2026</small></li>
+<li>Financial Literacy for Youth <small>Egyptian Banking Institute, Oct 2026</small></li>
+<li>CS50x: Introduction to Computer Science <small>HarvardX / edX, Nov 2024</small></li>
+<li>Foundational C# with Microsoft <small>freeCodeCamp + Microsoft, Jun 2025</small></li>
+<li>Data Structures and OOP with C++ <small>Udemy, OCSALY Academy, Jan 2025</small></li>
+<li>Python Programming Basics <small>Mahara-Tech / ITI, Nov 2025</small></li>
+<li>Python Training <small>MCIT, Jul–Aug 2025</small></li>
+<li>Algorithms and Problem Solving <small>Programming Advices, Jul 2025</small></li>
+<li>UX Design Fundamentals <small>Mahara-Tech / ITI, May 2026</small></li>
+<li>Data Analysis Course <small>SmartCareer Hub, 2026</small></li>
+<li>Youth Empowered Courses <small>Coca-Cola HBC Egypt, 2026</small></li>
+<li>Employability Skills: Be Ready <small>Assiut University, Aug–Sep 2025</small></li>
+</ul>
+</section>
+
+<section id="volunteering">
+<h2>Community</h2>
+<ul class="certs">
+<li>AL Lewaa Company, IT Member <small>Oct 2025 – Present</small></li>
+<li>YLY, Public Relations Committee Member <small>Jul 2025 – Present</small></li>
+<li>NASA Space Apps Challenge, Online Volunteer <small>Sep – Dec 2025</small></li>
+<li>The Helpers, HR Member <small>Oct – Dec 2025</small></li>
+<li>The Helpers, Media Member <small>Nov – Dec 2025</small></li>
+<li>MCIT, Trainee <small>Jul – Aug 2025</small></li>
+</ul>
+</section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p>Hiring for a security, GRC, or IT support role? Write to <a href="mailto:bavlyelkess2024@gmail.com">bavlyelkess2024@gmail.com</a> or call <a href="https://wa.me/201203876490">+20 1203876490</a> on WhatsApp.</p>
+<p><a href="https://www.linkedin.com/in/bavly-mamdouh-480892334">LinkedIn</a> · <a href="https://github.com/bavlyelkess2024">GitHub</a> · <a href="https://codeforces.com/profile/bavlyelkess2024">Codeforces</a></p>
+</div></footer>
+</body>
+</html>
